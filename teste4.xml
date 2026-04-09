@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<EloMaluco>
+    <EstadoAtual>
+        <row>
+            <col>vds</col>
+            <col>brs</col>
+            <col>vms</col>
+            <col>ams</col>
+        </row>
+        <row>
+            <col>amm</col>
+            <col>vdm</col>
+            <col>brm</col>
+            <col>vmm</col>
+        </row>
+        <row>
+            <col>amm</col>
+            <col>vdm</col>
+            <col>vzo</col>
+            <col>vmm</col>
+        </row>
+        <row>
+            <col>ami</col>
+            <col>vdi</col>
+            <col>bri</col>
+            <col>vmi</col>
+        </row>
+    </EstadoAtual>
+</EloMaluco>

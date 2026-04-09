@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1733519291 source:c:\users\robso\onedrive\Área de trabalho\codeblocks\elomaluco3\main.cpp
+	<iostream>
+	<vector>
+	<string>
+	<fstream>
+	<algorithm>
+	<random>
+	<map>
+
+1733519291 source:c:\users\robso\onedrive\Área de trabalho\codeblocks\projeto elo maluco\main.cpp
+	<iostream>
+	<vector>
+	<string>
+	<fstream>
+	<algorithm>
+	<random>
+	<map>
+
