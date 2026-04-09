@@ -1,6 +1,5 @@
-bin/
-obj/
-output/
-*.exe
-*.o
+.vscode/
+*.cbp
+*.layout
 *.depend
+CppProperties.json
