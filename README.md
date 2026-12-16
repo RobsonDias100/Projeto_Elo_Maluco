@@ -64,9 +64,13 @@ g++ -o EloMaluco main.cpp
 | `br`    | Branco   |        |               |
 | `vzo`   | Vazio    |        |               |
 
+## Projeto Relacionado
+
+- 🖥️ [EloMaluco-Interface-Grafica](https://github.com/RobsonDias100/EloMaluco-Interface-Grafica) — Interface gráfica em OpenGL/C desenvolvida para o mesmo puzzle.
+
 ## Autores
 
 - Robson Dias Carvalho Soares
 - Thiago Couto
 
-> Trabalho acadêmico — Projeto e Análise de Algoritmos (PAA) — 2024.2
+> Trabalho acadêmico — Projeto e Análise de Algoritmos (PAA) — UNIFEI Campus Itabira — 2024.2
